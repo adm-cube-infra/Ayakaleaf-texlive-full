@@ -1,3 +1,19 @@
+# Ayakaleaf TeX Live Full · Cube 版本
+
+本仓库维护 [Ayakaleaf](https://github.com/adm-cube-infra/Ayakaleaf) 沙箱编译使用的 TeX Live 镜像构建配置。多个 TeX Live 版本可以并存，便于旧论文继续使用原有的宏包和字体环境。
+
+使用 [Ayakaleaf Toolkit](https://github.com/adm-cube-infra/Ayakaleaf-toolkit) 部署时，在 `config/variables.env` 中设置以下变量。
+
+| 变量 | 用途 |
+| --- | --- |
+| `ALL_TEX_LIVE_DOCKER_IMAGES` | 按顺序列出编译节点可用的镜像及版本标签 |
+| `ALL_TEX_LIVE_DOCKER_IMAGE_NAMES` | 按相同顺序填写项目设置中显示的版本名称 |
+| `TEX_LIVE_DOCKER_IMAGE` | 从可用镜像中指定默认版本 |
+
+下方的版本表和发布徽章来自上游。Cube 部署以编译节点实际安装的镜像为准。
+
+---
+
 <div align="center">
 
 <picture>
