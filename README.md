@@ -1,7 +1,5 @@
 # Ayakaleaf TeX Live Full · Cube 版本
 
-Cube Toolkit 接入的站点请按[沙箱与内层配置说明](https://github.com/adm-cube-infra/Toolkit/blob/main/docs/overleaf.md)启用编译环境。下文路径用于独立站点。
-
 本仓库维护 [Ayakaleaf](https://github.com/adm-cube-infra/Ayakaleaf) 沙箱编译使用的 TeX Live 镜像构建配置。多个 TeX Live 版本可以并存，便于旧论文继续使用原有的宏包和字体环境。
 
 使用 [Ayakaleaf Toolkit](https://github.com/adm-cube-infra/Ayakaleaf-toolkit) 部署时，在 `config/variables.env` 中设置以下变量。
