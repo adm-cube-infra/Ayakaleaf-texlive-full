@@ -1,6 +1,6 @@
 # Ayakaleaf TeX Live Full · Cube 版本
 
-通过 Cube Toolkit 接入的站点默认关闭沙箱编译。选定支持目标架构的镜像后，编辑 `data/ayakaleaf-toolkit/config/variables.env`，在外层 `config.yaml` 设置 `sandboxed_compiles: true`，再从外层执行 `bin/up`。启用前请阅读[宿主机 Docker 权限说明](https://github.com/adm-cube-infra/Toolkit/blob/main/Web.md)。
+Cube Toolkit 接入的站点请按[沙箱与内层配置说明](https://github.com/adm-cube-infra/Toolkit/blob/main/docs/overleaf.md)启用编译环境。下文路径用于独立站点。
 
 本仓库维护 [Ayakaleaf](https://github.com/adm-cube-infra/Ayakaleaf) 沙箱编译使用的 TeX Live 镜像构建配置。多个 TeX Live 版本可以并存，便于旧论文继续使用原有的宏包和字体环境。
 
@@ -39,7 +39,6 @@ A fully-featured **TeXLive Docker image** designed for sandboxed LaTeX compilati
 
 This image aims to provide an almost complete TeXLive distribution with common fonts and tools preinstalled, in order to minimize compilation failures caused by missing packages or fonts. Notes: This Docker Image **doesn't contain** any sharelatex/overleaf component. It's used for Overleaf/Overleaf Pro's compile.
 
-
 ## ✨ Features
 
 > [!Note]
@@ -54,7 +53,6 @@ This image aims to provide an almost complete TeXLive distribution with common f
 - 🏷 Multiple TeXLive Version tags (2020 – Latest)
 - 🧑‍🔬 Knitr support for R code in LaTeX documents
 
-
 ## 🎯 Ayakaleaf Pro Usage
 
 TeXLive Full by Ayaka-notes is specially designed for [ayakaleaf-pro](https://github.com/ayaka-notes/ayakaleaf-pro), you can use the following environment variables to `config/variables.env` file if you are [toolkit user](https://github.com/overleaf/toolkit).
@@ -67,7 +65,6 @@ TEX_LIVE_DOCKER_IMAGE=ghcr.io/ayaka-notes/texlive-full:2026.1
 ```
 
 If you need more help, refer to [ayakaleaf pro documentation](https://ayakaleaf-pro.ayaka.space/on-premises/configuration/overleaf-toolkit/sandboxed-compiles)
-
 
 ## 📦 Available TeXLive Version
 
@@ -85,7 +82,6 @@ Thanks to Github Action, we can build all tex image parallel, which includes:
 | 2022 | Ubuntu 22.04 | `amd64` / `arm64` | `ghcr.io/ayaka-notes/texlive-full:2022.1` | Final |
 | 2021 | Ubuntu 20.04 | `amd64` / `arm64` | `ghcr.io/ayaka-notes/texlive-full:2021.1` | Final |
 | 2020 | Ubuntu 20.04 | `amd64` / `arm64` | `ghcr.io/ayaka-notes/texlive-full:2020.1` | Final |
-
 
 We use mirror archive from [texlive info](https://texlive.info/tlnet-archive/), which includes almost all texlive image ranging from 1996 to 2025. And thankes to Overleaf's Dockerfile, we can build this project faster.
 
@@ -112,20 +108,16 @@ The following packages are contained in the docker image.
 - gnupg gnuplot perl-modules perl ca-certificates
 - ghostscript qpdf r-base-core tar
 
-
 The following fonts are contained in the docker image.
 - [Google Fonts](https://fonts.google.com/)
 - [Microsoft msttcorefonts](https://packages.ubuntu.com/jammy/ttf-mscorefonts-installer)
 - [Overleaf supported fonts](https://www.overleaf.com/learn/latex/Questions/Which_OTF_or_TTF_fonts_are_supported_via_fontspec%3F)
 
-
 > [!WARNING] 
 > Please confirm whether the relevant fonts can be used commercially. We are **not responsible** for any legal issues arising from your incorrect use of fonts. Once you download image, You agree with this automatically.
 
-
 ## License
 MIT
-
 
 ## Known Issues and Solutions
 ### Problem 01: Font Cache Miss Problem
@@ -143,7 +135,6 @@ If you use texlive official image on docker hub `texlive/texlive`, you may find 
 
 ### Problem 04: Minted Package Error
 If you use `minted` package in your latex project, you may find that a permission error preventing access to minted config file. Please see [#131](https://github.com/yu-i-i/overleaf-cep/issues/131) for more details.
-
 
 ## Other Tech Reminder
 While build texlive image(before 2019), you may need to pay attention to the following problems:
