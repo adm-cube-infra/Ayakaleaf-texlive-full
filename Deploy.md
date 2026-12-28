@@ -1,5 +1,7 @@
 # TeX Live 编译镜像部署
 
+若站点由 Cube Toolkit 管理，先按[外层部署工具说明](README.md)核对配置路径与沙箱开关。下文的 Toolkit 目录指单独安装的 Ayakaleaf-toolkit。
+
 这是可选编译环境。先按 [Toolkit 指南](https://github.com/adm-cube-infra/Ayakaleaf-toolkit/blob/master/Deploy.md) 启动站点，登录认证不依赖此镜像。下列命令只在编译用 Docker 守护进程所在主机执行。拉取或构建任选一种。
 
 ## 1. 准备镜像

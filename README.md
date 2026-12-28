@@ -1,5 +1,7 @@
 # Ayakaleaf TeX Live Full · Cube 版本
 
+通过 Cube Toolkit 接入的站点默认关闭沙箱编译。选定支持目标架构的镜像后，编辑 `data/ayakaleaf-toolkit/config/variables.env`，在外层 `config.yaml` 设置 `sandboxed_compiles: true`，再从外层执行 `bin/up`。启用前请阅读[宿主机 Docker 权限说明](https://github.com/adm-cube-infra/Toolkit/blob/main/Web.md)。
+
 本仓库维护 [Ayakaleaf](https://github.com/adm-cube-infra/Ayakaleaf) 沙箱编译使用的 TeX Live 镜像构建配置。多个 TeX Live 版本可以并存，便于旧论文继续使用原有的宏包和字体环境。
 
 使用 [Ayakaleaf Toolkit](https://github.com/adm-cube-infra/Ayakaleaf-toolkit) 部署时，在 `config/variables.env` 中设置以下变量。
